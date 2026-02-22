@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<%- include("../partials/head") %>
+<body>
+  <%- include("../partials/header") %>
+  <main class="main <%= locals.background?`${background}`:"" %>">
+    <% if (locals.page) { %>
+      <% if (locals.page === 'characters') { %>
+      <%- include("../partials/characters") %>
+      <% } else if (locals.page === 'character') { %>
+        <%- include("../partials/character") %>
+      <% } %>
+    <% } %>
+  </main>
+  <%- include("../partials/footer") %>
+</body>
+</html>

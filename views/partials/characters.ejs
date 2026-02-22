@@ -1,0 +1,13 @@
+  <h2 class="page" >Characters</h2>
+  <div class="characters-layout">
+    <% characters.forEach(character => { %>
+      <div class="characters-wrapper">
+        <h2 class="name"><%= character.name %></h2>
+        <img class="img-characters" src="<%= character.headshot %>" alt="picture of <%= character.name %>" height="auto" width="100%">
+        <p><%= character.short %></p>
+        <div class="read-more-wrapper">
+          <a class="read-more" href="/<%= character.category %>/<%= character.slug %>">Read more</a>
+        </div>
+      </div>
+    <% }) %>
+  </div>

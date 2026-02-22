@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<%- include("../partials/head") %>
+<body>
+  <%- include("../partials/header") %>
+  <main class="main <%= locals.background?`${background}`:"" %>">
+    <div class="inscription">
+      <div class="inscription-wrapper">
+        <p class="inscription-text">
+          Three Rings for the Elven-kings under the sky,<br>
+          Seven for the Dwarf-lords in their halls of stone,<br>
+          Nine for Mortal Men doomed to die,<br>
+          One for the Dark Lord on his dark throne
+          In the Land of Mordor where the Shadows lie.<br>
+          One Ring to rule them all, One Ring to find them,<br>
+          One Ring to bring them all,<br> and in the darkness bind them
+          In the Land of Mordor where the Shadows lie.
+        </p>
+      </div>
+      <img class="inscription-img" src="/images/inscription.png" alt="The ring inscription" height="auto" width="150px">
+    </div>
+  </main>
+  <%- include("../partials/footer") %>
+</body>
+</html>
